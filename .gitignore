@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+data.json
+.DS_Store
+.claude/
+*.pdf
+task-manager.html
